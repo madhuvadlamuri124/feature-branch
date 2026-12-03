@@ -1,3 +1,3 @@
 #!/bin/bash
 #sample script 
-echo "sampl for variables"
+echo "sample for variables"
