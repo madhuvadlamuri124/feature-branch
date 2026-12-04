@@ -1,8 +1,8 @@
 #!/bin/bash
 
 #declaring variables
-PERSON1=madhu #no space between = and value
-PERSON2=chakri
+PERSON1=rajesh #no space between = and value
+PERSON2=mani
 
 #refering variables
 echo "$PERSON1 :: hello $PERSON2, how are you?"
