@@ -6,4 +6,4 @@ MOVIES=("RRR" "DJ" "murari")
 #list always start with 0
 echo "first movie is: ${MOVIES[0]}"
 echo "second movie is: ${MOVIES[1]}"
-echo "last movie is: ${MOVIES[@]}"
+echo "last movie is: ${MOVIES[2]}"
