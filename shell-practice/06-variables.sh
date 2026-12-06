@@ -1,5 +1,5 @@
 #!/bin/bash
-MOVIES=("RRR","DJ","murari")
+MOVIES=("RRR" "DJ" "murari")
 
 #size of above array is 3
 #index are 0,1,2
