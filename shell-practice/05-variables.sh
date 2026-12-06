@@ -2,10 +2,10 @@
 
 echo "please enter username::"
 
-read -s USERNAME # username is variable
+read USERNAME # username is variable
 
 echo "please enter password::"
 
-read -s PASSWORD 
+read  PASSWORD 
 
 echo "username is : $USERNAME, password is : $PASSWORD"
