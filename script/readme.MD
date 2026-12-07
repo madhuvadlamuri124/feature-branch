@@ -1,4 +1,6 @@
-**steps**
+# shell script
+
+**steps:**
 * create repo in github
 * clone repo in local laptop
 * start developing
@@ -14,8 +16,7 @@ git commit -m "why reason for commit"
 '''
 git push -u origin main
 '''
-* naming convention use small case and use (-) not to use spaces
+**naming convention use small case and use (-) not to use spaces**
 '''
-git add. ; git commit -m "update" ; git push -u origin main
-changes
+git add . ; git commit -m "update" ; git push -u origin main
 '''
