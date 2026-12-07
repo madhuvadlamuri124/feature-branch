@@ -5,7 +5,7 @@ USERID=$(id -u)
 if [ $USERID -ne 0 ]
 then 
     echo"please run the script with root access."
-    #exit 1 # manually exits if error come
+    exit 1 # manually exits if error come
 else 
     echo"you are super user"
 fi
