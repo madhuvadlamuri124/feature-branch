@@ -14,8 +14,8 @@ dnf install mysql -y
 
 if [ $? -ne 0 ]
 then
-    echo"Installation my SQL  Failure...."
+    echo"Installation of mysql.....  FAILURE...."
     exit 1
 else
-     echo""    
+     echo"Installation of mysql...SUCCESS...."    
 
